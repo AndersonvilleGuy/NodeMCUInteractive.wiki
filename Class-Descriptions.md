@@ -1,4 +1,3 @@
-# Class Descriptions #
 * AccessPoint
 * * Stores Data for and provides functionality for _"AP Mode"_
 * WiFiRouter
