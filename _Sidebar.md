@@ -1,1 +1,1 @@
-* Class Descriptions
+[Class Descriptions](https://github.com/AndersonvilleGuy/NodeMCUInteractive/wiki/Class-Descriptions)
